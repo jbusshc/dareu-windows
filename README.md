@@ -29,6 +29,9 @@ Requiere [Python](https://www.python.org/downloads/) 3.10 o posterior, sin depen
   **Iniciar con Windows** y salir. Si la luz está apagada, elegir un efecto o un color
   la enciende al 60 %.
 
+El porcentaje es el que informa el teclado y es aproximado: al enchufar el cable puede
+saltar varios puntos (en el FLEX 75, de 81 a 89 % en segundos).
+
 Si no lo ves, está en la flecha `^` junto al reloj; arrástralo a la barra para dejarlo fijo.
 
 **Comando:**
